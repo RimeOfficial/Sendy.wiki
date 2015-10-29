@@ -8,3 +8,4 @@ Welcome to the Sendy wiki!
 - RDS
 - SES
 - SNS
+- S3
