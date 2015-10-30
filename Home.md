@@ -1,6 +1,7 @@
 Welcome to the Sendy wiki!
 
-- OpsWorks
+Setup:
+- [[OpsWorks]]
 - GitHub+OpsWorks
 - IAM
 - Route53
