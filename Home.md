@@ -1,6 +1,6 @@
 Welcome to the Sendy wiki!
 
-Setup:
+# Setup
 - [[OpsWorks]]
 - GitHub+OpsWorks
 - IAM
