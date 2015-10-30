@@ -1,3 +1,6 @@
+# Custom Chef Recipes
+**Deploy:** `composer::install`, `cronjobs::default`
+
 ```json
 {
   "custom_env": {
