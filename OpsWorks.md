@@ -8,9 +8,14 @@
   "custom_env": {
     "cron_jobs": [
       {
-        "name"    : "send_email_test error_php",
+        "name"    : "scheduled",
         "minute"  : "*/5", "hour" : "*", "day" : "*", "month" : "*", "weekday" : "*",
         "command" : "php /srv/www/sendy/current/scheduled.php > /dev/null 2>&1"
+      },
+      {
+        "name"    : "import-csv",
+        "minute"  : "*/1", "hour" : "*", "day" : "*", "month" : "*", "weekday" : "*",
+        "command" : "php /srv/www/sendy/current/import-csv.php > /dev/null 2>&1"
       }
     ]
   }
