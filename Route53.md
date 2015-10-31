@@ -20,14 +20,14 @@ Name | Type | Value
 ---- | ---- | -----
 mail.rime.co. | TXT | "<Value>v=spf1 a mx include:amazonses.com ~all</Value>"
 
-## SES - Domain verification
+## SES - Domain verification (Auto)
 **Reference:** https://us-west-2.console.aws.amazon.com/ses/home?region=us-west-2#verified-senders-domain:
 
 Name | Type | Value
 ---- | ---- | -----
-mail.rime.co. | TXT | "amazonses:11c8347375c790+60e154ce4a58e5117fWDOtZt+dM0="
+amazonses_.mail.rime.co. | TXT | "11c8347375c790+60e154ce4a58e5117fWDOtZt+dM0="
 
-## SES - DKIM
+## SES - DKIM (Auto)
 Name | Type | Value
 ---- | ---- | -----
 a29aefa73026274b8295396b37c45447._domainkey.mail.rime.co. | CNAME | a29aefa73026274b8295396b37c45447.dkim.amazonses.com
