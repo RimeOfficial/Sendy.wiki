@@ -4,7 +4,7 @@ Welcome to the Sendy wiki!
 - [[OpsWorks]]
 - GitHub+OpsWorks
 - IAM
-- Route53
+- [[Route53]]
 - ELB
 - RDS
 - SES
