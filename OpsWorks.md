@@ -1,10 +1,10 @@
 # App `Sendy`
-#### Application Source
+### Application Source
 **App source type** Git  
 **Repository URL** https://github.com/RimeOfficial/Sendy.git  
 **Branch/Revision** master  
 
-#### Data Sources
+### Data Sources
 **Data source type** RDS  
 **Database instance** mydbinstance  
 **Database name** sendy  
