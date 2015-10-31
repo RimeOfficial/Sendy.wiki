@@ -1,4 +1,4 @@
-# App **Sendy**
+# App `Sendy`
 #### Application Source
 **App source type** Git  
 **Repository URL** https://github.com/RimeOfficial/Sendy.git  
