@@ -28,7 +28,7 @@ mail.rime.co. | TXT | "<Value>v=spf1 a mx include:amazonses.com ~all</Value>"
 
 Name | Type | Value
 ---- | ---- | -----
-amazonses_.mail.rime.co. | TXT | "11c8347375c790+60e154ce4a58e5117fWDOtZt+dM0="
+_amazonses.mail.rime.co. | TXT | "11c8347375c790+60e154ce4a58e5117fWDOtZt+dM0="
 
 ## SES - DKIM (Auto)
 Name | Type | Value
