@@ -16,6 +16,11 @@
         "name"    : "import-csv",
         "minute"  : "*/1", "hour" : "*", "day" : "*", "month" : "*", "weekday" : "*",
         "command" : "php /srv/www/sendy/current/import-csv.php > /dev/null 2>&1"
+      },
+      {
+        "name"    : "autoresponders",
+        "minute"  : "*/1", "hour" : "*", "day" : "*", "month" : "*", "weekday" : "*",
+        "command" : "php /srv/www/sendy/current/autoresponders.php > /dev/null 2>&1"
       }
     ]
   }
