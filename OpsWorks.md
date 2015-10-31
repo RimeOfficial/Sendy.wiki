@@ -1,3 +1,14 @@
+# App **Sendy**
+#### Application Source
+**App source type** Git  
+**Repository URL** https://github.com/RimeOfficial/Sendy.git  
+**Branch/Revision** master  
+
+#### Data Sources
+**Data source type** RDS  
+**Database instance** mydbinstance  
+**Database name** sendy  
+
 # Custom Chef Recipes
 **Repository URL** `https://github.com/RimeOfficial/opsworks-cookbooks`  
 **Deploy:** `composer::install`, `cronjobs::default`
