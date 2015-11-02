@@ -1,7 +1,7 @@
 # Hosted Zone
 Domain Name | Type | Record Set Count | Comment | Hosted Zone ID
 ----------- | ---- | ---------------- | ------- | --------------
-mail.rime.co. | Public | 9 | |
+sendy.rime.co. | Public | 9 | |
 
 # Record Set
 ## Load Balancer
