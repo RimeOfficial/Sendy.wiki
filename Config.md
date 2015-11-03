@@ -3,12 +3,12 @@
 - `Rime` Production
 
 # Lists
+- ~~`auth`~~
 - `announcement`
 - `newsletter`
 - `notification`
 - `promotion`
 - `tips`
-- `auth`
 - `TRAI`
 
 # List Settings
