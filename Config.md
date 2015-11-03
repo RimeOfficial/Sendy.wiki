@@ -3,6 +3,7 @@
 - `Rime` Production
 
 # Lists
+- `beta`
 - ~~`auth`~~
 - `announcement`
 - `newsletter`
